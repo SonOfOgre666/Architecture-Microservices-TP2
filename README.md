@@ -28,12 +28,6 @@ L'objectif de ce laboratoire est de créer une application Java avec Spring, met
 
 ## Tests
 - Les tests unitaires sont disponibles dans `src/test/java/metier/MetierImplTest.java`.
-- Pour exécuter les tests :
-  ```bash
-  mvn test
-  ```
 
-## Prérequis
-- Java 8 ou supérieur
-- Maven 3.6+
-- Spring Framework 6.1.2
+## Demo
+[![TP2 Video](TP2.gif)](TP2.gif)
